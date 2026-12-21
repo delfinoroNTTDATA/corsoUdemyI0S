@@ -29,7 +29,7 @@ class ViewController: UIViewController {
     @IBAction func keyPressed(_ sender: UIButton) {
         sender.alpha = 0.5;
         
-        Timer.scheduledTimer(withTimeInterval: 0.2, repeats: false) { [weak self] _ in
+        Timer.scheduledTimer(withTimeInterval: 0.2, repeats: false) { _ in
             sender.alpha = 1.0
         }
         
