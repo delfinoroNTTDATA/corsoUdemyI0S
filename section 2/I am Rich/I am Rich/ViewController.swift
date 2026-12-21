@@ -1,0 +1,19 @@
+//
+//  ViewController.swift
+//  I am Rich
+//
+//  Created by Roberto Delfino on 20/12/2026.
+//
+
+import UIKit
+
+class ViewController: UIViewController {
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        // Do any additional setup after loading the view.
+    }
+
+
+}
+
