@@ -1,0 +1,5 @@
+#!/bin/bash
+# Keep README.md in sync with the projects in the repository.
+ROOT="$(git rev-parse --show-toplevel)"
+"$ROOT/scripts/update-readme.sh" || exit 1
+git add "$ROOT/README.md"
