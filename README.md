@@ -24,6 +24,7 @@ Each course section has its own folder with one small Xcode app.
 | Section 4 | [Dice Game](section%204/Dice%20Game/) | Dicee: tap **Roll** to show two random dice faces, on a green background with the Dicee logo. |
 | Section 5 | [Magic 8 Ball](section%205/Magic%208%20Ball/) | Ask the ball a question and tap **Ask**: it shows one of five random answers. The screen has an "Ask me anything..." title and starts with an empty ball. |
 | Section 6 | [AutoLayout](section%206/AutoLayout/) | The Dice Game rebuilt with Auto Layout, so the screen adapts to every iPhone size and to landscape. Tap **Roll** to show two random dice. |
+| Section 6 | [CalculatorLayout](section%206/CalculatorLayout/) | iOS app. |
 
 Each project folder has its own `README.md` with the iOS concepts it covers; the descriptions above come from there.
 
@@ -58,6 +59,10 @@ All projects are built with Swift, UIKit and Storyboards (`Main.storyboard`, `Ap
 │       ├── README.md   # what the app does and what it covers
 │       ├── AutoLayout.xcodeproj
 │       └── AutoLayout/   # Swift sources, storyboards, assets
+│   └── CalculatorLayout/
+│       ├── README.md   # what the app does and what it covers
+│       ├── CalculatorLayout.xcodeproj
+│       └── CalculatorLayout/   # Swift sources, storyboards, assets
 ```
 <!-- PROJECTS:END -->
 
