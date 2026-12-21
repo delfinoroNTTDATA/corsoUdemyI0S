@@ -31,7 +31,11 @@ while IFS= read -r dir; do
   storyboard="$dir/$name/Base.lproj/Main.storyboard"
 
   desc="iOS app."
-  if [ -f "$storyboard" ]; then
+  project_readme="$dir/README.md"
+  if [ -f "$project_readme" ]; then
+    # First paragraph after the title of the project's own README.
+    desc=$(awk 'NR > 1 && NF { print; exit }' "$project_readme" | sed 's/|/\\|/g')
+  elif [ -f "$storyboard" ]; then
     label=$(grep -o 'text="[^"]*"' "$storyboard" | head -1 | sed 's/text="\(.*\)"/\1/' || true)
     image=$(grep -o 'image="[^"]*"' "$storyboard" | head -1 | sed 's/image="\(.*\)"/\1/' || true)
     if [ -n "$label" ] && [ -n "$image" ]; then
@@ -55,6 +59,7 @@ while IFS= read -r dir; do
   fi
   tree="$tree
 │   └── $name/
+│       ├── README.md   # what the app does and what it covers
 │       ├── $name.xcodeproj
 │       └── $name/   # Swift sources, storyboards, assets"
 done <<< "$projects"
@@ -63,6 +68,8 @@ block="$START
 ## Projects
 
 $table
+
+Each project folder has its own \`README.md\` with the iOS concepts it covers; the descriptions above come from there.
 
 All projects are built with Swift, UIKit and Storyboards (\`Main.storyboard\`, \`AppDelegate\`, \`SceneDelegate\`, \`ViewController\`), with images managed in \`Assets.xcassets\`.
 

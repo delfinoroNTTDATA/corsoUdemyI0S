@@ -1,17 +1,31 @@
 # corsoUdemyI0S
 
-My exercises and projects from a Udemy iOS course.
+My exercises and projects from a Udemy iOS development course (iOS 13+, Swift, UIKit).
+Each course section has its own folder with one small Xcode app.
+
+## What I've learned so far
+
+| Topic | Where |
+|-------|-------|
+| Creating an Xcode project, running on the Simulator | I am Rich, I am poor |
+| Building a UI in Interface Builder: `UILabel`, `UIImageView`, `UIButton` | All projects |
+| Images and app icons in `Assets.xcassets` | All projects |
+| Linking UI to code with `@IBOutlet` and `@IBAction` | Dice Game, Magic 8 Ball, AutoLayout |
+| Arrays and random values (`randomElement()`, `Int.random(in:)`) | Dice Game, Magic 8 Ball, AutoLayout |
+| Auto Layout: constraints, stack views, screen sizes and rotation | AutoLayout |
 
 <!-- PROJECTS:START -->
 ## Projects
 
 | Section | Project | Description |
 |---------|---------|-------------|
-| Section 2 | [I am Rich](section%202/I%20am%20Rich/) | Shows the "I Am Rich" label and the diamond image. |
-| Section 3 | [I am poor](section%203/I%20am%20poor/) | Shows the "I am poor" label and the coal image. |
-| Section 4 | [Dice Game](section%204/Dice%20Game/) | Shows the GreenBackground image. |
-| Section 5 | [Magic 8 Ball](section%205/Magic%208%20Ball/) | Shows the "Ask me anything..." label and the background image. |
-| Section 6 | [AutoLayout](section%206/AutoLayout/) | Shows the GreenBackground image. |
+| Section 2 | [I am Rich](section%202/I%20am%20Rich/) | First app of the course: a single screen with an "I Am Rich" title and a diamond picture, built entirely in Interface Builder (no Swift logic). |
+| Section 3 | [I am poor](section%203/I%20am%20poor/) | Course challenge: rebuild "I am Rich" from scratch as "I am poor", showing an "I am poor" title and a piece of coal (no Swift logic). |
+| Section 4 | [Dice Game](section%204/Dice%20Game/) | Dicee: tap **Roll** to show two random dice faces, on a green background with the Dicee logo. |
+| Section 5 | [Magic 8 Ball](section%205/Magic%208%20Ball/) | Ask the ball a question and tap **Ask**: it shows one of five random answers. The screen has an "Ask me anything..." title and starts with an empty ball. |
+| Section 6 | [AutoLayout](section%206/AutoLayout/) | The Dice Game rebuilt with Auto Layout, so the screen adapts to every iPhone size and to landscape. Tap **Roll** to show two random dice. |
+
+Each project folder has its own `README.md` with the iOS concepts it covers; the descriptions above come from there.
 
 All projects are built with Swift, UIKit and Storyboards (`Main.storyboard`, `AppDelegate`, `SceneDelegate`, `ViewController`), with images managed in `Assets.xcassets`.
 
@@ -21,22 +35,27 @@ All projects are built with Swift, UIKit and Storyboards (`Main.storyboard`, `Ap
 .
 ├── section 2/
 │   └── I am Rich/
+│       ├── README.md   # what the app does and what it covers
 │       ├── I am Rich.xcodeproj
 │       └── I am Rich/   # Swift sources, storyboards, assets
 ├── section 3/
 │   └── I am poor/
+│       ├── README.md   # what the app does and what it covers
 │       ├── I am poor.xcodeproj
 │       └── I am poor/   # Swift sources, storyboards, assets
 ├── section 4/
 │   └── Dice Game/
+│       ├── README.md   # what the app does and what it covers
 │       ├── Dice Game.xcodeproj
 │       └── Dice Game/   # Swift sources, storyboards, assets
 ├── section 5/
 │   └── Magic 8 Ball/
+│       ├── README.md   # what the app does and what it covers
 │       ├── Magic 8 Ball.xcodeproj
 │       └── Magic 8 Ball/   # Swift sources, storyboards, assets
 ├── section 6/
 │   └── AutoLayout/
+│       ├── README.md   # what the app does and what it covers
 │       ├── AutoLayout.xcodeproj
 │       └── AutoLayout/   # Swift sources, storyboards, assets
 ```
