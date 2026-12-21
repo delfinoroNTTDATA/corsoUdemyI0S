@@ -10,6 +10,7 @@ My exercises and projects from a Udemy iOS course.
 | Section 2 | [I am Rich](section%202/I%20am%20Rich/) | Shows the "I Am Rich" label and the diamond image. |
 | Section 3 | [I am poor](section%203/I%20am%20poor/) | Shows the "I am poor" label and the coal image. |
 | Section 4 | [Dice Game](section%204/Dice%20Game/) | Shows the GreenBackground image. |
+| Section 5 | [Magic 8 Ball](section%205/Magic%208%20Ball/) | Shows the "Ask me anything..." label and the background image. |
 
 All projects are built with Swift, UIKit and Storyboards (`Main.storyboard`, `AppDelegate`, `SceneDelegate`, `ViewController`), with images managed in `Assets.xcassets`.
 
@@ -29,6 +30,10 @@ All projects are built with Swift, UIKit and Storyboards (`Main.storyboard`, `Ap
 │   └── Dice Game/
 │       ├── Dice Game.xcodeproj
 │       └── Dice Game/   # Swift sources, storyboards, assets
+├── section 5/
+│   └── Magic 8 Ball/
+│       ├── Magic 8 Ball.xcodeproj
+│       └── Magic 8 Ball/   # Swift sources, storyboards, assets
 ```
 <!-- PROJECTS:END -->
 
