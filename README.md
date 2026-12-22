@@ -26,6 +26,7 @@ Each course section has its own folder with one small Xcode app.
 | Section 6 | [AutoLayout](section%206/AutoLayout/) | The Dice Game rebuilt with Auto Layout, so the screen adapts to every iPhone size and to landscape. Tap **Roll** to show two random dice. |
 | Section 6 | [CalculatorLayout](section%206/CalculatorLayout/) | iOS app. |
 | Section 7 | [Xylophone](section%207/Xylophone/) | iOS app. |
+| Section 8 | [EggTimer](section%208/EggTimer/) | Shows the "How do you like your eggs?" label and the soft_egg image. |
 
 Each project folder has its own `README.md` with the iOS concepts it covers; the descriptions above come from there.
 
@@ -69,6 +70,11 @@ All projects are built with Swift, UIKit and Storyboards (`Main.storyboard`, `Ap
 │       ├── README.md   # what the app does and what it covers
 │       ├── Xylophone.xcodeproj
 │       └── Xylophone/   # Swift sources, storyboards, assets
+├── section 8/
+│   └── EggTimer/
+│       ├── README.md   # what the app does and what it covers
+│       ├── EggTimer.xcodeproj
+│       └── EggTimer/   # Swift sources, storyboards, assets
 ```
 <!-- PROJECTS:END -->
 
