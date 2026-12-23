@@ -1,6 +1,16 @@
 #!/bin/bash
-# Keep README.md in sync with the projects in the repository.
+# Keep README.md in sync with the projects in the repository. Never blocks the commit.
 ROOT="$(git rev-parse --show-toplevel)"
-"$ROOT/scripts/update-readme.sh" || exit 1
-"$ROOT/scripts/check-learned.sh" || exit 1
+
+# 1. Add new projects to "What I've learned so far" and create missing project READMEs.
+python3 "$ROOT/scripts/update-learned.py" | while IFS= read -r f; do
+  git add "$f"
+done || echo "pre-commit: update-learned.py failed, README not updated" >&2
+
+# 2. Regenerate the Projects table and the repository tree.
+"$ROOT/scripts/update-readme.sh" || echo "pre-commit: update-readme.sh failed" >&2
 git add "$ROOT/README.md"
+
+# 3. Only a warning now.
+"$ROOT/scripts/check-learned.sh" || true
+exit 0

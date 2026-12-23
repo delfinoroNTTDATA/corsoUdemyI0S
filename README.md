@@ -12,14 +12,15 @@ Each course section has its own folder with one small Xcode app.
 | Images and app icons in `Assets.xcassets` | All projects |
 | Linking UI to code with `@IBOutlet` and `@IBAction` | Dice Game and every later project |
 | Arrays and random values (`randomElement()`, `Int.random(in:)`) | Dice Game, Magic 8 Ball, AutoLayout |
-| Auto Layout: constraints, stack views, screen sizes and rotation | AutoLayout, CalculatorLayout |
-| One `@IBAction` for many buttons, reading `sender.currentTitle` | CalculatorLayout, Xylophone, EggTimer, Quizzler |
+| Auto Layout: constraints, stack views, screen sizes and rotation | AutoLayout, CalculatorLayout, Destini |
+| One `@IBAction` for many buttons, reading `sender.currentTitle` | CalculatorLayout, Xylophone, EggTimer, Quizzler, Destini |
 | Property observers (`didSet`), computed properties, `guard let`, `switch` | CalculatorLayout |
 | Playing sounds with `AVFoundation` (`AVAudioPlayer`) and error handling with `do`/`try`/`catch` | Xylophone, EggTimer |
 | `Timer`: delays, repeating countdowns, `invalidate()`, `#selector` | Xylophone, EggTimer, Quizzler |
 | Dictionaries and type conversion (`Int` → `Float`) | EggTimer |
 | Showing progress with `UIProgressView` | EggTimer, Quizzler |
-| MVC pattern, structs, `mutating` methods | Quizzler |
+| MVC pattern, structs, `mutating` methods | Quizzler, Destini |
+| Changing a button's title from code (`setTitle(_:for:)`) | Destini |
 
 <!-- PROJECTS:START -->
 ## Projects
@@ -35,6 +36,7 @@ Each course section has its own folder with one small Xcode app.
 | Section 7 | [Xylophone](section%207/Xylophone/) | Seven coloured keys (C to B): tapping a key plays its note and briefly dims the key. |
 | Section 8 | [EggTimer](section%208/EggTimer/) | Choose **Soft**, **Medium** or **Hard**: a progress bar fills up while the egg cooks, then the title changes to "DONE!" and an alarm plays. |
 | Section 9 | [Quizzler](section%209/Quizzler/) | A true/false quiz: answer each question with **True** or **False**, the button flashes green or red, and the score and progress bar update. The quiz restarts after the last question. |
+| Section 10 | [Destini](section%2010/Destini/) | A choose-your-own-adventure story: each screen shows a piece of the story and two choices, and the choice you tap decides where the story goes next, until one of three endings brings you back to the start. |
 
 Each project folder has its own `README.md` with the iOS concepts it covers; the descriptions above come from there.
 
@@ -88,6 +90,11 @@ All projects are built with Swift, UIKit and Storyboards (`Main.storyboard`, `Ap
 │       ├── README.md   # what the app does and what it covers
 │       ├── Quizzler.xcodeproj
 │       └── Quizzler/   # Swift sources, storyboards, assets
+├── section 10/
+│   └── Destini/
+│       ├── README.md   # what the app does and what it covers
+│       ├── Destini.xcodeproj
+│       └── Destini/   # Swift sources, storyboards, assets
 ```
 <!-- PROJECTS:END -->
 
@@ -99,5 +106,6 @@ All projects are built with Swift, UIKit and Storyboards (`Main.storyboard`, `Ap
 
 > The Projects and Repository structure sections are generated automatically
 > by `scripts/update-readme.sh` on every commit (see `.githooks/pre-commit`).
-> "What I've learned so far" is written by hand: `scripts/check-learned.sh`
-> stops the commit if a project is not named there yet.
+> New projects are also added to "What I've learned so far" automatically by
+> `scripts/update-learned.py`, from the iOS topics found in their code; it also
+> creates the project's `README.md` if it is missing. Rows can then be edited by hand.
