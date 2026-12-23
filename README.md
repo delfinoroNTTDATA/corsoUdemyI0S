@@ -12,15 +12,18 @@ Each course section has its own folder with one small Xcode app.
 | Images and app icons in `Assets.xcassets` | All projects |
 | Linking UI to code with `@IBOutlet` and `@IBAction` | Dice Game and every later project |
 | Arrays and random values (`randomElement()`, `Int.random(in:)`) | Dice Game, Magic 8 Ball, AutoLayout |
-| Auto Layout: constraints, stack views, screen sizes and rotation | AutoLayout, CalculatorLayout, Destini |
+| Auto Layout: constraints, stack views, screen sizes and rotation | AutoLayout, CalculatorLayout, Destini, BMI Calculator |
 | One `@IBAction` for many buttons, reading `sender.currentTitle` | CalculatorLayout, Xylophone, EggTimer, Quizzler, Destini |
 | Property observers (`didSet`), computed properties, `guard let`, `switch` | CalculatorLayout |
 | Playing sounds with `AVFoundation` (`AVAudioPlayer`) and error handling with `do`/`try`/`catch` | Xylophone, EggTimer |
 | `Timer`: delays, repeating countdowns, `invalidate()`, `#selector` | Xylophone, EggTimer, Quizzler |
 | Dictionaries and type conversion (`Int` → `Float`) | EggTimer |
 | Showing progress with `UIProgressView` | EggTimer, Quizzler |
-| MVC pattern, structs, `mutating` methods | Quizzler, Destini |
+| MVC pattern, structs, `mutating` methods | Quizzler, Destini, BMI Calculator |
 | Changing a button's title from code (`setTitle(_:for:)`) | Destini |
+| Multiple screens: segues, `performSegue`, `prepare(for:sender:)` | BMI Calculator |
+| Presenting and dismissing view controllers | BMI Calculator |
+| Reading input from `UISlider` | BMI Calculator |
 
 <!-- PROJECTS:START -->
 ## Projects
@@ -37,6 +40,7 @@ Each course section has its own folder with one small Xcode app.
 | Section 8 | [EggTimer](section%208/EggTimer/) | Choose **Soft**, **Medium** or **Hard**: a progress bar fills up while the egg cooks, then the title changes to "DONE!" and an alarm plays. |
 | Section 9 | [Quizzler](section%209/Quizzler/) | A true/false quiz: answer each question with **True** or **False**, the button flashes green or red, and the score and progress bar update. The quiz restarts after the last question. |
 | Section 10 | [Destini](section%2010/Destini/) | A choose-your-own-adventure story: each screen shows a piece of the story and two choices, and the choice you tap decides where the story goes next, until one of three endings brings you back to the start. |
+| Section 11 | [BMI Calculator](section%2011/BMI%20Calculator/) | BMI Calculator, the section 11 project of the course. Its screen shows "CALCULATE YOUR BMI", "Height", "0m", "Weight", "0Kg", "YOUR RESULT", "19.5", "EAT SOME MORE SNACKS!", "CALCULATE", "RECALCULATE". |
 
 Each project folder has its own `README.md` with the iOS concepts it covers; the descriptions above come from there.
 
@@ -95,6 +99,11 @@ All projects are built with Swift, UIKit and Storyboards (`Main.storyboard`, `Ap
 │       ├── README.md   # what the app does and what it covers
 │       ├── Destini.xcodeproj
 │       └── Destini/   # Swift sources, storyboards, assets
+├── section 11/
+│   └── BMI Calculator/
+│       ├── README.md   # what the app does and what it covers
+│       ├── BMI Calculator.xcodeproj
+│       └── BMI Calculator/   # Swift sources, storyboards, assets
 ```
 <!-- PROJECTS:END -->
 
