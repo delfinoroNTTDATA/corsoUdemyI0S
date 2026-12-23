@@ -10,9 +10,16 @@ Each course section has its own folder with one small Xcode app.
 | Creating an Xcode project, running on the Simulator | I am Rich, I am poor |
 | Building a UI in Interface Builder: `UILabel`, `UIImageView`, `UIButton` | All projects |
 | Images and app icons in `Assets.xcassets` | All projects |
-| Linking UI to code with `@IBOutlet` and `@IBAction` | Dice Game, Magic 8 Ball, AutoLayout |
+| Linking UI to code with `@IBOutlet` and `@IBAction` | Dice Game and every later project |
 | Arrays and random values (`randomElement()`, `Int.random(in:)`) | Dice Game, Magic 8 Ball, AutoLayout |
-| Auto Layout: constraints, stack views, screen sizes and rotation | AutoLayout |
+| Auto Layout: constraints, stack views, screen sizes and rotation | AutoLayout, CalculatorLayout |
+| One `@IBAction` for many buttons, reading `sender.currentTitle` | CalculatorLayout, Xylophone, EggTimer, Quizzler |
+| Property observers (`didSet`), computed properties, `guard let`, `switch` | CalculatorLayout |
+| Playing sounds with `AVFoundation` (`AVAudioPlayer`) and error handling with `do`/`try`/`catch` | Xylophone, EggTimer |
+| `Timer`: delays, repeating countdowns, `invalidate()`, `#selector` | Xylophone, EggTimer, Quizzler |
+| Dictionaries and type conversion (`Int` → `Float`) | EggTimer |
+| Showing progress with `UIProgressView` | EggTimer, Quizzler |
+| MVC pattern, structs, `mutating` methods | Quizzler |
 
 <!-- PROJECTS:START -->
 ## Projects
@@ -24,10 +31,10 @@ Each course section has its own folder with one small Xcode app.
 | Section 4 | [Dice Game](section%204/Dice%20Game/) | Dicee: tap **Roll** to show two random dice faces, on a green background with the Dicee logo. |
 | Section 5 | [Magic 8 Ball](section%205/Magic%208%20Ball/) | Ask the ball a question and tap **Ask**: it shows one of five random answers. The screen has an "Ask me anything..." title and starts with an empty ball. |
 | Section 6 | [AutoLayout](section%206/AutoLayout/) | The Dice Game rebuilt with Auto Layout, so the screen adapts to every iPhone size and to landscape. Tap **Roll** to show two random dice. |
-| Section 6 | [CalculatorLayout](section%206/CalculatorLayout/) | iOS app. |
-| Section 7 | [Xylophone](section%207/Xylophone/) | iOS app. |
-| Section 8 | [EggTimer](section%208/EggTimer/) | Shows the "How do you like your eggs?" label and the soft_egg image. |
-| Section 9 | [Quizzler](section%209/Quizzler/) | iOS app. |
+| Section 6 | [CalculatorLayout](section%206/CalculatorLayout/) | A calculator screen built with nested stack views, then made to work: digits, decimal point, **AC**, **+/-**, **%** and the four operations, with chained calculations and a division-by-zero "Error". |
+| Section 7 | [Xylophone](section%207/Xylophone/) | Seven coloured keys (C to B): tapping a key plays its note and briefly dims the key. |
+| Section 8 | [EggTimer](section%208/EggTimer/) | Choose **Soft**, **Medium** or **Hard**: a progress bar fills up while the egg cooks, then the title changes to "DONE!" and an alarm plays. |
+| Section 9 | [Quizzler](section%209/Quizzler/) | A true/false quiz: answer each question with **True** or **False**, the button flashes green or red, and the score and progress bar update. The quiz restarts after the last question. |
 
 Each project folder has its own `README.md` with the iOS concepts it covers; the descriptions above come from there.
 
@@ -92,3 +99,5 @@ All projects are built with Swift, UIKit and Storyboards (`Main.storyboard`, `Ap
 
 > The Projects and Repository structure sections are generated automatically
 > by `scripts/update-readme.sh` on every commit (see `.githooks/pre-commit`).
+> "What I've learned so far" is written by hand: `scripts/check-learned.sh`
+> stops the commit if a project is not named there yet.
