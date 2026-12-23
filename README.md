@@ -27,6 +27,7 @@ Each course section has its own folder with one small Xcode app.
 | Section 6 | [CalculatorLayout](section%206/CalculatorLayout/) | iOS app. |
 | Section 7 | [Xylophone](section%207/Xylophone/) | iOS app. |
 | Section 8 | [EggTimer](section%208/EggTimer/) | Shows the "How do you like your eggs?" label and the soft_egg image. |
+| Section 9 | [Quizzler](section%209/Quizzler/) | iOS app. |
 
 Each project folder has its own `README.md` with the iOS concepts it covers; the descriptions above come from there.
 
@@ -75,6 +76,11 @@ All projects are built with Swift, UIKit and Storyboards (`Main.storyboard`, `Ap
 │       ├── README.md   # what the app does and what it covers
 │       ├── EggTimer.xcodeproj
 │       └── EggTimer/   # Swift sources, storyboards, assets
+├── section 9/
+│   └── Quizzler/
+│       ├── README.md   # what the app does and what it covers
+│       ├── Quizzler.xcodeproj
+│       └── Quizzler/   # Swift sources, storyboards, assets
 ```
 <!-- PROJECTS:END -->
 
