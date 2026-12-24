@@ -12,18 +12,20 @@ Each course section has its own folder with one small Xcode app.
 | Images and app icons in `Assets.xcassets` | All projects |
 | Linking UI to code with `@IBOutlet` and `@IBAction` | Dice Game and every later project |
 | Arrays and random values (`randomElement()`, `Int.random(in:)`) | Dice Game, Magic 8 Ball, AutoLayout |
-| Auto Layout: constraints, stack views, screen sizes and rotation | AutoLayout, CalculatorLayout, Destini, BMI Calculator |
-| One `@IBAction` for many buttons, reading `sender.currentTitle` | CalculatorLayout, Xylophone, EggTimer, Quizzler, Destini |
+| Auto Layout: constraints, stack views, screen sizes and rotation | AutoLayout, CalculatorLayout, Destini, BMI Calculator, Tipsy |
+| One `@IBAction` for many buttons, reading `sender.currentTitle` | CalculatorLayout, Xylophone, EggTimer, Quizzler, Destini, Tipsy |
 | Property observers (`didSet`), computed properties, `guard let`, `switch` | CalculatorLayout |
 | Playing sounds with `AVFoundation` (`AVAudioPlayer`) and error handling with `do`/`try`/`catch` | Xylophone, EggTimer |
 | `Timer`: delays, repeating countdowns, `invalidate()`, `#selector` | Xylophone, EggTimer, Quizzler |
 | Dictionaries and type conversion (`Int` → `Float`) | EggTimer |
 | Showing progress with `UIProgressView` | EggTimer, Quizzler |
-| MVC pattern, structs, `mutating` methods | Quizzler, Destini, BMI Calculator |
+| MVC pattern, structs, `mutating` methods | Quizzler, Destini, BMI Calculator, Tipsy |
 | Changing a button's title from code (`setTitle(_:for:)`) | Destini |
-| Multiple screens: segues, `performSegue`, `prepare(for:sender:)` | BMI Calculator |
-| Presenting and dismissing view controllers | BMI Calculator |
+| Multiple screens: segues, `performSegue`, `prepare(for:sender:)` | BMI Calculator, Tipsy |
+| Presenting and dismissing view controllers | BMI Calculator, Tipsy |
 | Reading input from `UISlider` | BMI Calculator |
+| Reading input from `UIStepper` | Tipsy |
+| Text input with `UITextField` and its delegate | Tipsy |
 
 <!-- PROJECTS:START -->
 ## Projects
@@ -41,6 +43,7 @@ Each course section has its own folder with one small Xcode app.
 | Section 9 | [Quizzler](section%209/Quizzler/) | A true/false quiz: answer each question with **True** or **False**, the button flashes green or red, and the score and progress bar update. The quiz restarts after the last question. |
 | Section 10 | [Destini](section%2010/Destini/) | A choose-your-own-adventure story: each screen shows a piece of the story and two choices, and the choice you tap decides where the story goes next, until one of three endings brings you back to the start. |
 | Section 11 | [BMI Calculator](section%2011/BMI%20Calculator/) | BMI Calculator, the section 11 project of the course. Its screen shows "CALCULATE YOUR BMI", "Height", "0m", "Weight", "0Kg", "YOUR RESULT", "19.5", "EAT SOME MORE SNACKS!", "CALCULATE", "RECALCULATE". |
+| Section 12 | [Tipsy](section%2012/Tipsy/) | Tipsy, the section 12 project of the course. Its screen shows "Select tip", "Choose Split", "2", "Enter bill total", "56.32", "Total per person", "Split between 2 people, with 10% tip.", "0%", "10%", "20%", "Calculate", "Recalculate". |
 
 Each project folder has its own `README.md` with the iOS concepts it covers; the descriptions above come from there.
 
@@ -104,6 +107,11 @@ All projects are built with Swift, UIKit and Storyboards (`Main.storyboard`, `Ap
 │       ├── README.md   # what the app does and what it covers
 │       ├── BMI Calculator.xcodeproj
 │       └── BMI Calculator/   # Swift sources, storyboards, assets
+├── section 12/
+│   └── Tipsy/
+│       ├── README.md   # what the app does and what it covers
+│       ├── Tipsy.xcodeproj
+│       └── Tipsy/   # Swift sources, storyboards, assets
 ```
 <!-- PROJECTS:END -->
 
