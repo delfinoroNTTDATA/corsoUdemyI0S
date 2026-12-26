@@ -14,25 +14,29 @@ Each course section has its own folder with one small Xcode app.
 | Arrays and random values (`randomElement()`, `Int.random(in:)`) | Dice Game, Magic 8 Ball, AutoLayout |
 | Auto Layout: constraints, stack views, screen sizes and rotation | AutoLayout, CalculatorLayout, Destini, BMI Calculator, Tipsy, Clima |
 | One `@IBAction` for many buttons, reading `sender.currentTitle` | CalculatorLayout, Xylophone, EggTimer, Quizzler, Destini, Tipsy |
-| Property observers (`didSet`), computed properties, `guard let`, `switch` | CalculatorLayout |
+| Property observers (`didSet`), computed properties, `guard let`, `switch` | CalculatorLayout, FlashChat |
 | Playing sounds with `AVFoundation` (`AVAudioPlayer`) and error handling with `do`/`try`/`catch` | Xylophone, EggTimer |
 | `Timer`: delays, repeating countdowns, `invalidate()`, `#selector` | Xylophone, EggTimer, Quizzler |
 | Dictionaries and type conversion (`Int` → `Float`) | EggTimer |
 | Showing progress with `UIProgressView` | EggTimer, Quizzler |
 | MVC pattern, structs, `mutating` methods | Quizzler, Destini, BMI Calculator, Tipsy |
 | Changing a button's title from code (`setTitle(_:for:)`) | Destini |
-| Multiple screens: segues, `performSegue`, `prepare(for:sender:)` | BMI Calculator, Tipsy |
-| Presenting and dismissing view controllers | BMI Calculator, Tipsy |
+| Multiple screens: segues, `performSegue`, `prepare(for:sender:)` | BMI Calculator, Tipsy, FlashChat |
+| Presenting and dismissing view controllers | BMI Calculator, Tipsy, FlashChat |
 | Reading input from `UISlider` | BMI Calculator |
 | Reading input from `UIStepper` | Tipsy |
-| Text input with `UITextField` and its delegate | Tipsy, Clima |
+| Text input with `UITextField` and its delegate | Tipsy, Clima, FlashChat |
 | Protocols and the delegate pattern | Clima |
 | Extensions to split code by responsibility | Clima |
 | Networking with `URLSession` | Clima |
 | Parsing JSON with `Codable` / `JSONDecoder` | Clima |
-| Updating the UI from the main thread (`DispatchQueue.main`) | Clima |
+| Updating the UI from the main thread (`DispatchQueue.main`) | Clima, FlashChat |
 | Getting the user's location with `CoreLocation` | Clima |
 | Practising the topics of the earlier projects | ByteCoin |
+| Classes, inheritance and `init` | FlashChat |
+| Lists with `UITableView`: data source, delegate, reusable cells | FlashChat |
+| Firebase: authentication and Firestore | FlashChat |
+| Navigation controllers and the navigation bar | FlashChat |
 
 <!-- PROJECTS:START -->
 ## Projects
@@ -53,6 +57,7 @@ Each course section has its own folder with one small Xcode app.
 | Section 12 | [Tipsy](section%2012/Tipsy/) | Tipsy, the section 12 project of the course. Its screen shows "Select tip", "Choose Split", "2", "Enter bill total", "56.32", "Total per person", "Split between 2 people, with 10% tip.", "0%", "10%", "20%", "Calculate", "Recalculate". |
 | Section 13 | [Clima](section%2013/Clima/) | iOS app. |
 | Section 14 | [ByteCoin](section%2014/ByteCoin/) | iOS app. |
+| Section 15 | [FlashChat](section%2015/FlashChat/) | FlashChat, the section 15 project of the course. Its screen shows "Log In", "Register". |
 
 Each project folder has its own `README.md` with the iOS concepts it covers; the descriptions above come from there.
 
@@ -131,6 +136,11 @@ All projects are built with Swift, UIKit and Storyboards (`Main.storyboard`, `Ap
 │       ├── README.md   # what the app does and what it covers
 │       ├── ByteCoin.xcodeproj
 │       └── ByteCoin/   # Swift sources, storyboards, assets
+├── section 15/
+│   └── FlashChat/
+│       ├── README.md   # what the app does and what it covers
+│       ├── FlashChat.xcodeproj
+│       └── FlashChat/   # Swift sources, storyboards, assets
 ```
 <!-- PROJECTS:END -->
 
