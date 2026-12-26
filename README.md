@@ -51,7 +51,7 @@ Each course section has its own folder with one small Xcode app.
 | Section 10 | [Destini](section%2010/Destini/) | A choose-your-own-adventure story: each screen shows a piece of the story and two choices, and the choice you tap decides where the story goes next, until one of three endings brings you back to the start. |
 | Section 11 | [BMI Calculator](section%2011/BMI%20Calculator/) | BMI Calculator, the section 11 project of the course. Its screen shows "CALCULATE YOUR BMI", "Height", "0m", "Weight", "0Kg", "YOUR RESULT", "19.5", "EAT SOME MORE SNACKS!", "CALCULATE", "RECALCULATE". |
 | Section 12 | [Tipsy](section%2012/Tipsy/) | Tipsy, the section 12 project of the course. Its screen shows "Select tip", "Choose Split", "2", "Enter bill total", "56.32", "Total per person", "Split between 2 people, with 10% tip.", "0%", "10%", "20%", "Calculate", "Recalculate". |
-| Section 13 | [Clima](section%2013/Clima/) | Clima, the section 13 project of the course. Its screen shows "21", "°", "C", "London". |
+| Section 13 | [Clima](section%2013/Clima/) | iOS app. |
 | Section 14 | [ByteCoin](section%2014/ByteCoin/) | ByteCoin, the section 14 project of the course. |
 
 Each project folder has its own `README.md` with the iOS concepts it covers; the descriptions above come from there.
