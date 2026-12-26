@@ -12,7 +12,7 @@ Each course section has its own folder with one small Xcode app.
 | Images and app icons in `Assets.xcassets` | All projects |
 | Linking UI to code with `@IBOutlet` and `@IBAction` | Dice Game and every later project |
 | Arrays and random values (`randomElement()`, `Int.random(in:)`) | Dice Game, Magic 8 Ball, AutoLayout |
-| Auto Layout: constraints, stack views, screen sizes and rotation | AutoLayout, CalculatorLayout, Destini, BMI Calculator, Tipsy |
+| Auto Layout: constraints, stack views, screen sizes and rotation | AutoLayout, CalculatorLayout, Destini, BMI Calculator, Tipsy, Clima |
 | One `@IBAction` for many buttons, reading `sender.currentTitle` | CalculatorLayout, Xylophone, EggTimer, Quizzler, Destini, Tipsy |
 | Property observers (`didSet`), computed properties, `guard let`, `switch` | CalculatorLayout |
 | Playing sounds with `AVFoundation` (`AVAudioPlayer`) and error handling with `do`/`try`/`catch` | Xylophone, EggTimer |
@@ -25,7 +25,14 @@ Each course section has its own folder with one small Xcode app.
 | Presenting and dismissing view controllers | BMI Calculator, Tipsy |
 | Reading input from `UISlider` | BMI Calculator |
 | Reading input from `UIStepper` | Tipsy |
-| Text input with `UITextField` and its delegate | Tipsy |
+| Text input with `UITextField` and its delegate | Tipsy, Clima |
+| Protocols and the delegate pattern | Clima |
+| Extensions to split code by responsibility | Clima |
+| Networking with `URLSession` | Clima |
+| Parsing JSON with `Codable` / `JSONDecoder` | Clima |
+| Updating the UI from the main thread (`DispatchQueue.main`) | Clima |
+| Getting the user's location with `CoreLocation` | Clima |
+| Practising the topics of the earlier projects | ByteCoin |
 
 <!-- PROJECTS:START -->
 ## Projects
@@ -44,6 +51,8 @@ Each course section has its own folder with one small Xcode app.
 | Section 10 | [Destini](section%2010/Destini/) | A choose-your-own-adventure story: each screen shows a piece of the story and two choices, and the choice you tap decides where the story goes next, until one of three endings brings you back to the start. |
 | Section 11 | [BMI Calculator](section%2011/BMI%20Calculator/) | BMI Calculator, the section 11 project of the course. Its screen shows "CALCULATE YOUR BMI", "Height", "0m", "Weight", "0Kg", "YOUR RESULT", "19.5", "EAT SOME MORE SNACKS!", "CALCULATE", "RECALCULATE". |
 | Section 12 | [Tipsy](section%2012/Tipsy/) | Tipsy, the section 12 project of the course. Its screen shows "Select tip", "Choose Split", "2", "Enter bill total", "56.32", "Total per person", "Split between 2 people, with 10% tip.", "0%", "10%", "20%", "Calculate", "Recalculate". |
+| Section 13 | [Clima](section%2013/Clima/) | Clima, the section 13 project of the course. Its screen shows "21", "°", "C", "London". |
+| Section 14 | [ByteCoin](section%2014/ByteCoin/) | ByteCoin, the section 14 project of the course. |
 
 Each project folder has its own `README.md` with the iOS concepts it covers; the descriptions above come from there.
 
@@ -112,6 +121,16 @@ All projects are built with Swift, UIKit and Storyboards (`Main.storyboard`, `Ap
 │       ├── README.md   # what the app does and what it covers
 │       ├── Tipsy.xcodeproj
 │       └── Tipsy/   # Swift sources, storyboards, assets
+├── section 13/
+│   └── Clima/
+│       ├── README.md   # what the app does and what it covers
+│       ├── Clima.xcodeproj
+│       └── Clima/   # Swift sources, storyboards, assets
+├── section 14/
+│   └── ByteCoin/
+│       ├── README.md   # what the app does and what it covers
+│       ├── ByteCoin.xcodeproj
+│       └── ByteCoin/   # Swift sources, storyboards, assets
 ```
 <!-- PROJECTS:END -->
 

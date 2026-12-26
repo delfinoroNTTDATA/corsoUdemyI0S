@@ -1,0 +1,8 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# API keys (see Clima/Secrets.swift.example)
+Clima/Secrets.swift
