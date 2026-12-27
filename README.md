@@ -37,6 +37,7 @@ Each course section has its own folder with one small Xcode app.
 | Lists with `UITableView`: data source, delegate, reusable cells | FlashChat |
 | Firebase: authentication and Firestore | FlashChat |
 | Navigation controllers and the navigation bar | FlashChat |
+| Building screens with SwiftUI | I am Rich (SwiftUI), RobertoCard |
 
 <!-- PROJECTS:START -->
 ## Projects
@@ -58,6 +59,8 @@ Each course section has its own folder with one small Xcode app.
 | Section 13 | [Clima](section%2013/Clima/) | iOS app. |
 | Section 14 | [ByteCoin](section%2014/ByteCoin/) | iOS app. |
 | Section 15 | [FlashChat](section%2015/FlashChat/) | FlashChat, the section 15 project of the course. Its screen shows "Log In", "Register". |
+| Section 17 | [RobertoCard](section%2017/RobertoCard/) | RobertoCard, the section 17 project of the course. |
+| Section 17 | [I am Rich (SwiftUI)](section%2017/I%20am%20Rich%20(SwiftUI)/) | I am Rich (SwiftUI), the section 17 project of the course. |
 
 Each project folder has its own `README.md` with the iOS concepts it covers; the descriptions above come from there.
 
@@ -141,6 +144,15 @@ All projects are built with Swift, UIKit and Storyboards (`Main.storyboard`, `Ap
 │       ├── README.md   # what the app does and what it covers
 │       ├── FlashChat.xcodeproj
 │       └── FlashChat/   # Swift sources, storyboards, assets
+├── section 17/
+│   └── RobertoCard/
+│       ├── README.md   # what the app does and what it covers
+│       ├── RobertoCard.xcodeproj
+│       └── RobertoCard/   # Swift sources, storyboards, assets
+│   └── I am Rich (SwiftUI)/
+│       ├── README.md   # what the app does and what it covers
+│       ├── I am Rich (SwiftUI).xcodeproj
+│       └── I am Rich (SwiftUI)/   # Swift sources, storyboards, assets
 ```
 <!-- PROJECTS:END -->
 
