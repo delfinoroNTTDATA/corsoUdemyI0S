@@ -11,7 +11,7 @@ Each course section has its own folder with one small Xcode app.
 | Building a UI in Interface Builder: `UILabel`, `UIImageView`, `UIButton` | All projects |
 | Images and app icons in `Assets.xcassets` | All projects |
 | Linking UI to code with `@IBOutlet` and `@IBAction` | Dice Game and every later project |
-| Arrays and random values (`randomElement()`, `Int.random(in:)`) | Dice Game, Magic 8 Ball, AutoLayout |
+| Arrays and random values (`randomElement()`, `Int.random(in:)`) | Dice Game, Magic 8 Ball, AutoLayout, Dice (Swift UI) |
 | Auto Layout: constraints, stack views, screen sizes and rotation | AutoLayout, CalculatorLayout, Destini, BMI Calculator, Tipsy, Clima |
 | One `@IBAction` for many buttons, reading `sender.currentTitle` | CalculatorLayout, Xylophone, EggTimer, Quizzler, Destini, Tipsy |
 | Property observers (`didSet`), computed properties, `guard let`, `switch` | CalculatorLayout, FlashChat |
@@ -37,7 +37,7 @@ Each course section has its own folder with one small Xcode app.
 | Lists with `UITableView`: data source, delegate, reusable cells | FlashChat |
 | Firebase: authentication and Firestore | FlashChat |
 | Navigation controllers and the navigation bar | FlashChat |
-| Building screens with SwiftUI | I am Rich (SwiftUI), RobertoCard |
+| Building screens with SwiftUI | I am Rich (SwiftUI), RobertoCard, Dice (Swift UI) |
 
 <!-- PROJECTS:START -->
 ## Projects
@@ -60,6 +60,7 @@ Each course section has its own folder with one small Xcode app.
 | Section 14 | [ByteCoin](section%2014/ByteCoin/) | iOS app. |
 | Section 15 | [FlashChat](section%2015/FlashChat/) | FlashChat, the section 15 project of the course. Its screen shows "Log In", "Register". |
 | Section 17 | [RobertoCard](section%2017/RobertoCard/) | RobertoCard, the section 17 project of the course. |
+| Section 17 | [Dice (Swift UI)](section%2017/Dice%20(Swift%20UI)/) | Dice (Swift UI), the section 17 project of the course. |
 | Section 17 | [I am Rich (SwiftUI)](section%2017/I%20am%20Rich%20(SwiftUI)/) | I am Rich (SwiftUI), the section 17 project of the course. |
 
 Each project folder has its own `README.md` with the iOS concepts it covers; the descriptions above come from there.
@@ -149,6 +150,10 @@ All projects are built with Swift, UIKit and Storyboards (`Main.storyboard`, `Ap
 │       ├── README.md   # what the app does and what it covers
 │       ├── RobertoCard.xcodeproj
 │       └── RobertoCard/   # Swift sources, storyboards, assets
+│   └── Dice (Swift UI)/
+│       ├── README.md   # what the app does and what it covers
+│       ├── Dice (Swift UI).xcodeproj
+│       └── Dice (Swift UI)/   # Swift sources, storyboards, assets
 │   └── I am Rich (SwiftUI)/
 │       ├── README.md   # what the app does and what it covers
 │       ├── I am Rich (SwiftUI).xcodeproj
