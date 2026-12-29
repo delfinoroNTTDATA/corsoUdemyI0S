@@ -28,16 +28,16 @@ Each course section has its own folder with one small Xcode app.
 | Text input with `UITextField` and its delegate | Tipsy, Clima, FlashChat |
 | Protocols and the delegate pattern | Clima |
 | Extensions to split code by responsibility | Clima |
-| Networking with `URLSession` | Clima |
-| Parsing JSON with `Codable` / `JSONDecoder` | Clima |
-| Updating the UI from the main thread (`DispatchQueue.main`) | Clima, FlashChat |
+| Networking with `URLSession` | Clima, Hacker News |
+| Parsing JSON with `Codable` / `JSONDecoder` | Clima, Hacker News |
+| Updating the UI from the main thread (`DispatchQueue.main`) | Clima, FlashChat, Hacker News |
 | Getting the user's location with `CoreLocation` | Clima |
 | Practising the topics of the earlier projects | ByteCoin |
-| Classes, inheritance and `init` | FlashChat |
+| Classes, inheritance and `init` | FlashChat, Hacker News |
 | Lists with `UITableView`: data source, delegate, reusable cells | FlashChat |
 | Firebase: authentication and Firestore | FlashChat |
 | Navigation controllers and the navigation bar | FlashChat |
-| Building screens with SwiftUI | I am Rich (SwiftUI), RobertoCard, Dice (Swift UI) |
+| Building screens with SwiftUI | I am Rich (SwiftUI), RobertoCard, Dice (Swift UI), Hacker News |
 
 <!-- PROJECTS:START -->
 ## Projects
@@ -61,6 +61,7 @@ Each course section has its own folder with one small Xcode app.
 | Section 15 | [FlashChat](section%2015/FlashChat/) | FlashChat, the section 15 project of the course. Its screen shows "Log In", "Register". |
 | Section 17 | [RobertoCard](section%2017/RobertoCard/) | RobertoCard, the section 17 project of the course. |
 | Section 17 | [Dice (Swift UI)](section%2017/Dice%20(Swift%20UI)/) | Dice (Swift UI), the section 17 project of the course. |
+| Section 17 | [Hacker News](section%2017/Hacker%20News/) | Hacker News, the section 17 project of the course. |
 | Section 17 | [I am Rich (SwiftUI)](section%2017/I%20am%20Rich%20(SwiftUI)/) | I am Rich (SwiftUI), the section 17 project of the course. |
 
 Each project folder has its own `README.md` with the iOS concepts it covers; the descriptions above come from there.
@@ -154,6 +155,10 @@ All projects are built with Swift, UIKit and Storyboards (`Main.storyboard`, `Ap
 │       ├── README.md   # what the app does and what it covers
 │       ├── Dice (Swift UI).xcodeproj
 │       └── Dice (Swift UI)/   # Swift sources, storyboards, assets
+│   └── Hacker News/
+│       ├── README.md   # what the app does and what it covers
+│       ├── Hacker News.xcodeproj
+│       └── Hacker News/   # Swift sources, storyboards, assets
 │   └── I am Rich (SwiftUI)/
 │       ├── README.md   # what the app does and what it covers
 │       ├── I am Rich (SwiftUI).xcodeproj
